@@ -10,21 +10,21 @@
 /* Applies to all lists, ignores navbar */
 ul li,
 ol li {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 .navbar li {
-    margin-bottom: 0;
+  margin-bottom: 0;
 }
 
 /* Applies to all alert boxes */
 .alert {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 
 /* Applies to all page buttons */
 a.list-group-item {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 
 /* Applies dotted lines to tooltips */
@@ -39,7 +39,7 @@ blockquote {
   border-left: 5px solid #6d2280;
   margin: 1.5em 10px;
   padding: 0.5em 10px;
-  quotes: "\201C""\201D""\2018""\2019";
+  quotes: "\201C" "\201D" "\2018" "\2019";
 }
 
 .popup {
@@ -79,25 +79,25 @@ blockquote {
 }
 
 .spoiler {
-    background-color: gray;
-    color: transparent;
-    user-select: none;
+  background-color: gray;
+  color: transparent;
+  user-select: none;
 }
 
-    .spoiler:hover {
-        background-color: inherit;
-        color: inherit;
-    }
+.spoiler:hover {
+  background-color: inherit;
+  color: inherit;
+}
 
 .clickable-image {
-    cursor: pointer !important;
+  cursor: pointer !important;
 }
 
 .accordion-button {
   background-color: #7a298f;
   color: #f8f9fa; /* Ensure the text is readable */
-  border-bottom-right-radius: calc(.25rem - 1px) !important;
-  border-bottom-left-radius: calc(.25rem - 1px) !important;
+  border-bottom-right-radius: calc(0.25rem - 1px) !important;
+  border-bottom-left-radius: calc(0.25rem - 1px) !important;
 }
 
 .accordion-button:not(.collapsed) {
@@ -125,156 +125,154 @@ blockquote {
 /* Scrollable tables used for in the Misc pages */
 
 .table-container {
-    max-height: 60vh;
-    overflow-x: auto; 
-    overflow-y: auto; 
-    position: relative;
-    border: 1px solid black; 
+  max-height: 60vh;
+  overflow-x: auto;
+  overflow-y: auto;
+  position: relative;
+  border: 1px solid black;
 }
 
 /* Physical/Special split table image size control */
 
 #physical-special-split img {
-    height: 20px; 
-    width: auto;
-    margin: 2px;
+  height: 20px;
+  width: auto;
+  margin: 2px;
 }
 
 /* Hackmon blacklist table specifics */
 .blacklist-table {
-    border-collapse: collapse;
-    table-layout: auto;
-    text-align: center;
-    border-spacing: 0;
-    margin: 0;
-    max-width: 100%;
-    width: auto;
+  border-collapse: collapse;
+  table-layout: auto;
+  text-align: center;
+  border-spacing: 0;
+  margin: 0;
+  max-width: 100%;
+  width: auto;
 }
 
 .blacklist-table th,
 .blacklist-table td {
-    text-align: center;
-    vertical-align: middle;
-    padding: 0.75rem;
-    border: none;
+  text-align: center;
+  vertical-align: middle;
+  padding: 0.75rem;
+  border: none;
 }
 
 .blacklist-table thead th {
-    position: sticky;
-    top: 0;
-    z-index: 2;
-    background: #212529;
-    color: #fff;
-    padding: 0.75rem;
-    border: none;
-    text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #212529;
+  color: #fff;
+  padding: 0.75rem;
+  border: none;
+  text-align: center;
 }
-    .blacklist-table thead th:nth-child(3),
-    .blacklist-table tbody td:nth-child(3) {
-        min-width: 180px; 
-        white-space: normal;
-        word-break: break-word;
-        text-align: center;
-    }
+.blacklist-table thead th:nth-child(3),
+.blacklist-table tbody td:nth-child(3) {
+  min-width: 180px;
+  white-space: normal;
+  word-break: break-word;
+  text-align: center;
+}
 
-    .blacklist-table thead th:nth-child(4),
-    .blacklist-table tbody td:nth-child(4) {
-        min-width: 250px;
-        white-space: normal;
-        word-break: break-word;
-        text-align: center;
-    }
+.blacklist-table thead th:nth-child(4),
+.blacklist-table tbody td:nth-child(4) {
+  min-width: 250px;
+  white-space: normal;
+  word-break: break-word;
+  text-align: center;
+}
 
 /* Cloner table specifics */
 .cloner-table {
-    border-collapse: collapse;
-    table-layout: auto;
-    text-align: center;
-    border-spacing: 0;
-    margin: 0;
-    max-width: 100%;
-    width: auto;
+  border-collapse: collapse;
+  table-layout: auto;
+  text-align: center;
+  border-spacing: 0;
+  margin: 0;
+  max-width: 100%;
+  width: auto;
 }
 
 .cloner-table th,
 .cloner-table td {
-    text-align: center;
-    vertical-align: middle;
-    padding: 0.75rem;
-    border: none;
+  text-align: center;
+  vertical-align: middle;
+  padding: 0.75rem;
+  border: none;
 }
 
 .cloner-table thead th {
-    position: sticky;
-    top: 0;
-    z-index: 2;
-    background: #212529;
-    color: #fff;
-    padding: 0.75rem;
-    border: none;
-    text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #212529;
+  color: #fff;
+  padding: 0.75rem;
+  border: none;
+  text-align: center;
 }
 
-    .cloner-table thead th:nth-child(3),
-    .cloner-table tbody td:nth-child(3) {
-        min-width: 180px;
-        white-space: normal;
-        word-break: break-word;
-        text-align: center;
-    }
+.cloner-table thead th:nth-child(3),
+.cloner-table tbody td:nth-child(3) {
+  min-width: 180px;
+  white-space: normal;
+  word-break: break-word;
+  text-align: center;
+}
 
-    .cloner-table thead th:nth-child(4),
-    .cloner-table tbody td:nth-child(4) {
-        min-width: 180px;
-        white-space: normal;
-        word-break: break-word;
-        text-align: center;
-    }
+.cloner-table thead th:nth-child(4),
+.cloner-table tbody td:nth-child(4) {
+  min-width: 180px;
+  white-space: normal;
+  word-break: break-word;
+  text-align: center;
+}
 
-    .cloner-table thead th:nth-child(5),
-    .cloner-table tbody td:nth-child(5) {
-        min-width: 350px;
-        white-space: normal;
-        word-break: break-word;
-        text-align: center;
-    }
+.cloner-table thead th:nth-child(5),
+.cloner-table tbody td:nth-child(5) {
+  min-width: 350px;
+  white-space: normal;
+  word-break: break-word;
+  text-align: center;
+}
 
 /* Jargon table specifics */
 .jargon-table {
-    border-collapse: collapse;
-    table-layout: auto;
-    text-align: center;
-    border-spacing: 0;
-    margin: 0;
-    max-width: 100%;
-    width: auto;
+  border-collapse: collapse;
+  table-layout: auto;
+  text-align: center;
+  border-spacing: 0;
+  margin: 0;
+  max-width: 100%;
+  width: auto;
 }
 
-    .jargon-table thead th {
-        position: sticky;
-        top: 0;
-        z-index: 2;
-        background: #212529;
-        color: #fff;
-        padding: 0.75rem;
-        border: none; /* no border on header cells */
-        text-align: center;
-    }
+.jargon-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #212529;
+  color: #fff;
+  padding: 0.75rem;
+  border: none; /* no border on header cells */
+  text-align: center;
+}
 
-    .jargon-table tbody th,
-    .jargon-table tbody td {
-        border: 1px solid #000; /* borders only on body cells */
-        text-align: center;
-        vertical-align: middle;
-        padding: 0.75rem;
-    }
+.jargon-table tbody th,
+.jargon-table tbody td {
+  border: 1px solid #000; /* borders only on body cells */
+  text-align: center;
+  vertical-align: middle;
+  padding: 0.75rem;
+}
 
-        /* Left-align definitions (2nd column) for readability */
-        .jargon-table tbody td:nth-child(2) {
-            text-align: left;
-        }
-
-
+/* Left-align definitions (2nd column) for readability */
+.jargon-table tbody td:nth-child(2) {
+  text-align: left;
+}
 
 /* End of table section */
 
@@ -420,7 +418,7 @@ blockquote {
 }
 
 .chimera {
-    color: #32a925;
+  color: #32a925;
 }
 
 .clefable {
