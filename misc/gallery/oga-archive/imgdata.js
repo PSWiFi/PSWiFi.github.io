@@ -538,4 +538,11 @@ var imgdata = [
     month_numerical: 4,
     year: 2020,
   },
+  {
+    filename: "202612_Holiday-animated.gif",
+    authors: ["dawolfkid"],
+    oga_theme: "Slay Season",
+    month_numerical: 12,
+    year: 2026,
+  },
 ];
